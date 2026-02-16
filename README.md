@@ -1,5 +1,7 @@
 # interopverse
 
+**Live:** [interopverse (Vercel)](https://interopverse-4zhg4bci0-jesse-altons-projects.vercel.app)
+
 A low-poly demo for the **OMI (Open Metaverse Interoperability)** GLTF extensions working group. It explores a draft protocol for **connectable metaverse property**: villages, plots, and portals that can be defined once and connected across platforms.
 
 ## What we were working on
