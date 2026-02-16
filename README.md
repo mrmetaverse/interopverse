@@ -44,4 +44,4 @@ npm run build
 
 ## License
 
-MIT (or your choice).
+MIT — see [LICENSE](LICENSE).
